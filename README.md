@@ -33,6 +33,4 @@ I am a passionate Computer Science and Engineering student focusing on full-stac
 ---
 
 ### 🌐 Connect with Me:
-- **LinkedIn:** [Your LinkedIn Link Here]
-- **Portfolio / Website:** [Your Portfolio Link Here]
-- **Email:** [Your Professional Email Here]
+- **Email:** [avinashkumar.jsr09@gmail.com]
